@@ -49,14 +49,14 @@ export const About = () => {
       <Page header="About">
         <Text>
           <Paragraph>
-            I'm a passionate programmer, who is always looking for new
-            challenges to improve myself, also a team player, who is always
-            ready to learn new things and help others.
-            <br />I was born and raised in Nagpur, India. I love to play guitar
-            and ukulele and in my free time I like to read books, watch movies
-            and play video games.
+           Results driven Frontend Software Engineer with 4 years of experience developing
+enterprise scale web applications serving millions of users. Demonstrated
+expertise in creating high performance React applications with complex state
+management and real time data visualization. Proven track record of reducing
+load times by 40% and implementing responsive designs that increased mobile
+user engagement by 65%.
           </Paragraph>
-          <Educations>
+          {/* <Educations>
             <AboutItem
               color={blue}
               active
@@ -82,7 +82,7 @@ export const About = () => {
                 image: sos,
               }}
             />
-          </Educations>
+          </Educations> */}
         </Text>
         <SkillsWrapper>
           {show ? (

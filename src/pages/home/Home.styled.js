@@ -90,6 +90,21 @@ const textRotate2 = keyframes`
 }
 `;
 
+const textRotate3 = keyframes`
+0%{
+  transform: translate3d(0, 200%, 0) rotateX(-180deg);
+}
+40%{
+  transform: translate3d(0, 200%, 0) rotateX(-180deg);
+}
+60%{
+  transform: translate3d(0, 100%, 0) rotateX(-90deg);
+}
+100%{
+  transform: translate3d(0, 100%, 0) rotateX(-90deg);
+}
+`;
+
 export const Position = styled(PageHeaderStyled)`
   background: unset;
   line-height: unset;
@@ -115,11 +130,14 @@ export const Position = styled(PageHeaderStyled)`
       position: absolute;
       top: 2%;
       left: 0;
+      line-height:46px;
       span {
         transform-origin: bottom;
         transform: translate3d(0, 100%, 0) rotateX(-90deg);
         animation: ${textRotate2} 2.4s infinite alternate;
       }
+    }
+     
     }
   }
   @media screen and (max-width: 1204px) {

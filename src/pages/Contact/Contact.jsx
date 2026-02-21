@@ -57,7 +57,7 @@ export const Contact = () => {
         </ContactForm>
         <div className="buttons">
           <div className="socials">
-            <a
+            {/* <a
               href="https://www.linkedin.com/in/teshankraut/"
               target="_blank"
               rel="noopener noreferrer"
@@ -92,7 +92,7 @@ export const Contact = () => {
                 <AiOutlineDownload size={40} />
                 <span>Resume</span>
               </DownloadButton>
-            </a>
+            </a> */}
           </div>
           <Button
             disabled={

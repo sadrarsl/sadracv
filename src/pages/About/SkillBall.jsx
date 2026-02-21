@@ -27,6 +27,8 @@ const Skills = () => {
     "ExpressJS",
     "ThreeJs",
     "Redux",
+    "Seo",
+    "WordPress"
   ];
   const g = useRef();
   useFrame(() => {
